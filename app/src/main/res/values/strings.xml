@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Secure Intruder Detection</string>
+    <string name="title_setup">Owner Setup</string>
+    <string name="title_home">Home</string>
+    <string name="title_logs">Intruder Logs</string>
+    
+    <!-- Setup Screen -->
+    <string name="setup_title">Owner Enrollment</string>
+    <string name="setup_subtitle">Register yourself as the device owner</string>
+    <string name="setup_biometric_prompt">Authenticate with your biometrics to continue</string>
+    <string name="setup_capture_selfie">Capture Reference Selfie</string>
+    <string name="setup_capture_instruction">Please position your face in the frame</string>
+    <string name="setup_email_hint">Secure Email for Alerts</string>
+    <string name="setup_complete">Complete Setup</string>
+    
+    <!-- Home Screen -->
+    <string name="home_title">Intruder Detection</string>
+    <string name="home_status_active">Detection Active</string>
+    <string name="home_status_inactive">Detection Inactive</string>
+    <string name="home_toggle_enable">Enable Detection</string>
+    <string name="home_toggle_disable">Disable Detection</string>
+    <string name="home_last_intruder">Last Intruder Detected</string>
+    <string name="home_no_intruders">No intruders detected yet</string>
+    
+    <!-- Logs Screen -->
+    <string name="logs_title">Intruder Logs</string>
+    <string name="logs_empty">No intruder attempts recorded</string>
+    <string name="logs_date">Date: %s</string>
+    <string name="logs_time">Time: %s</string>
+    <string name="logs_location">Location: %s</string>
+    
+    <!-- Biometric -->
+    <string name="biometric_title">Authentication Required</string>
+    <string name="biometric_subtitle">Confirm you are the device owner</string>
+    <string name="biometric_description">Use your biometric credential to verify your identity</string>
+    
+    <!-- Permissions -->
+    <string name="permission_camera_rationale">Camera permission is needed to capture intruder photos</string>
+    <string name="permission_location_rationale">Location permission is needed to track intruder locations</string>
+    <string name="permission_microphone_rationale">Microphone permission is needed for screen recording</string>
+    
+    <!-- Errors -->
+    <string name="error_camera_unavailable">Camera is unavailable</string>
+    <string name="error_biometric_unavailable">Biometric authentication is not available</string>
+    <string name="error_face_recognition_failed">Face recognition failed</string>
+    <string name="error_setup_incomplete">Please complete the setup process first</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_name">Intruder Detection</string>
+    <string name="notification_channel_description">Notifications for intruder detection events</string>
+    <string name="notification_intruder_detected">Intruder detected on your device</string>
+    <string name="notification_recording_active">Recording intruder session</string>
+</resources>
